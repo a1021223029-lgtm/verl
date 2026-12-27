@@ -1,0 +1,12 @@
+# Binary stack shipped in vllm/vllm-openai-rocm:v0.34.0.
+amd-aiter==0.1.28.post1
+torch==2.13.0+rocm10.0.0
+torchaudio==2.11.0+rocm10.0.0
+torchvision==0.28.0+rocm10.0.0
+triton==3.8.0+git669b31ac
+vllm==0.34.0+rocm100
+
+# Transformer Engine 2.17, ROCm 10, Python 3.12. Build only the PyTorch extension.
+transformer-engine @ https://stable.repo.amd.com/rocm/transformer_engine/whl-next/transformer-engine/transformer_engine-2.17.0%2Brocm10.0.0-py3-none-any.whl#sha256=307395f1ad5eebe486b4c0c78b929d23923f340022dd9186d2d2730cef24253c
+transformer-engine-rocm10 @ https://stable.repo.amd.com/rocm/transformer_engine/whl-next/transformer-engine-rocm10/transformer_engine_rocm10-2.17.0%2Brocm10.0.0-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=2db8e52ac6a03a0350d089cbb5557e7953085a99e474e39fd82715f99004b8d4
+transformer-engine-rocm-torch @ https://rocm.frameworks-devreleases.amd.com/whl-multi-arch-staging/transformer-engine-rocm-torch/transformer_engine_rocm_torch-2.17.0%2Brocm10.0.0.tar.gz#sha256=450a78adbf193478095ed7b5998ed7373133eb9793579366e0941acb52483f74
